@@ -1,0 +1,5 @@
+name = "doubao-nobel-vanadium-redox-flow-battery-skill"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
